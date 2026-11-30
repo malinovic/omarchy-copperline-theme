@@ -15,10 +15,10 @@ omarchy theme install https://github.com/malinovic/omarchy-copperline-theme
 
 | | |
 |---|---|
-| **Palette** | Graphite backgrounds (`#1E1E1E`) with Apple-style system colours for terminals |
+| **Palette** | Graphite backgrounds (`#1E1E1E`) with Catppuccin Mocha colours for terminals |
 | **Accent** | Warm peach `#EFB080` — window border, menu/launcher highlights, buttons, selections |
 | **Shell** | Translucent menu-bar-style bar, frosted popups, menus and launcher with hairline borders |
-| **Wallpaper** | *Dunes* — layered graphite hills, clean 4K (3840×2400) |
+| **Wallpaper** | *Sossusvlei* — a real Namib dune photo graded to graphite with lit dune faces, plus *Dunes*, layered graphite hills (both 4K, 3840×2400) |
 | **VS Code** | Cursor's original *Anysphere Dark* colours (peach functions match the accent) |
 | **Icons** | Yaru blue dark |
 
@@ -40,4 +40,5 @@ omarchy font set "GeistMono Nerd Font"
 ## Credits & licence
 
 - Theme: MIT — see [`LICENSE`](LICENSE).
+- *Sossusvlei* wallpaper: photo by Vicartb, CC0, via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Sossusvlei_Dunes_Namib.jpg).
 - VS Code colours: *Anysphere Dark* © Anysphere, MIT — see [`LICENSE.vscode-anysphere`](LICENSE.vscode-anysphere).
