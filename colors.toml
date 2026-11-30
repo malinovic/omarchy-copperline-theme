@@ -1,0 +1,37 @@
+# Copperline — a clean, macOS-inspired graphite theme with a thin copper-peach edge.
+# Neutral graphite surfaces, Apple system colors, and a warm peach accent.
+mode = "dark"
+
+accent = "#EFB080"
+selection = "#4A3A2E"
+muted = "#8E8E93"
+
+background = "#1E1E1E"
+dark_background = "#181818"
+darker_background = "#121212"
+lighter_background = "#2C2C2E"
+
+foreground = "#E5E5E7"
+dark_foreground = "#636366"
+light_foreground = "#C7C7CC"
+bright_foreground = "#FFFFFF"
+
+# Thin, quiet window outlines like macOS — soft peach on the focused window.
+hyprland_active_border = "rgba(c99a76cc)"
+hyprland_inactive_border = "rgba(3a3a3c99)"
+
+red = "#FF453A"
+yellow = "#FFD60A"
+orange = "#FF9F0A"
+green = "#32D74B"
+cyan = "#64D2FF"
+blue = "#0A84FF"
+magenta = "#BF5AF2"
+brown = "#AC8E68"
+
+bright_red = "#FF6961"
+bright_yellow = "#FFE45E"
+bright_green = "#5DE27A"
+bright_cyan = "#8FE0FF"
+bright_blue = "#409CFF"
+bright_magenta = "#DA8FFF"
